@@ -23,7 +23,7 @@ def criação():
     print(f"\nArquivo '{nome}' criado com sucesso!")
 
 def remover():
-    arquivos = listar_arquivos()
+    arquivos = listar_arquivos() + ".xlsx"
     remover = input("Digite o nome do arquivo: ")
     if remover in arquivos:
         os.remove(remover)
